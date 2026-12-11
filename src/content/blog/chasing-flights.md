@@ -1,6 +1,7 @@
 ---
 title: 那些年，我們一起追的航班
-date: 2025-09
+date: 2023
+dateEnd: 2026
 published: 2026-12-11
 location: 香港 · 仁川 · 伊斯坦堡
 coverImage: /img/chasing-flights-cover.jpg
